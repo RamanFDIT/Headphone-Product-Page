@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Gaming Headphones - Premium Audio Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900">
+    
+    <!-- Fixed 3D Canvas -->
+    <div id="canvas-container">
+        <canvas id="three-canvas"></canvas>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                ELITE GAMING
+                <span class="hero-subtitle">HEADPHONES</span>
+            </h1>
+            <p class="hero-description">
+                Experience unparalleled audio precision with cutting-edge technology
+            </p>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <svg class="scroll-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 1 - Premium Drivers -->
+    <section id="section-1" class="feature-section">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card feature-left">
+                    <div class="feature-number">01</div>
+                    <h2 class="feature-title">Premium 50mm Drivers</h2>
+                    <p class="feature-description">
+                        Experience crystal-clear audio with our custom-tuned 50mm neodymium drivers. 
+                        Every sound, from the deepest bass to the highest treble, is reproduced with 
+                        stunning accuracy and detail.
+                    </p>
+                    <ul class="feature-list">
+                        <li>50mm Neodymium Drivers</li>
+                        <li>Frequency Response: 20Hz - 20kHz</li>
+                        <li>Impedance: 32 Ohms</li>
+                        <li>THD: Less than 1%</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 2 - Comfort Design -->
+    <section id="section-2" class="feature-section">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card feature-right">
+                    <div class="feature-number">02</div>
+                    <h2 class="feature-title">Ergonomic Comfort</h2>
+                    <p class="feature-description">
+                        Designed for extended gaming sessions with premium memory foam ear cushions 
+                        and an adjustable lightweight headband. Experience comfort that lasts all day 
+                        without fatigue.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Memory Foam Cushions</li>
+                        <li>Breathable Protein Leather</li>
+                        <li>Adjustable Steel Headband</li>
+                        <li>Ultra-Light: 295g</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 3 - Microphone -->
+    <section id="section-3" class="feature-section">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card feature-left">
+                    <div class="feature-number">03</div>
+                    <h2 class="feature-title">Pro-Grade Microphone</h2>
+                    <p class="feature-description">
+                        Crystal-clear team communication with our detachable noise-canceling microphone. 
+                        Features advanced noise reduction technology to ensure your voice is heard loud 
+                        and clear.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Detachable Boom Mic</li>
+                        <li>Active Noise Cancellation</li>
+                        <li>Omnidirectional Pickup</li>
+                        <li>Frequency: 100Hz - 10kHz</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section 4 - Connectivity -->
+    <section id="section-4" class="feature-section">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card feature-right">
+                    <div class="feature-number">04</div>
+                    <h2 class="feature-title">Universal Compatibility</h2>
+                    <p class="feature-description">
+                        Connect seamlessly to all your gaming platforms. PC, PlayStation, Xbox, 
+                        Nintendo Switch, and mobile devices - one premium headset for every platform.
+                    </p>
+                    <ul class="feature-list">
+                        <li>3.5mm Audio Jack</li>
+                        <li>USB-C Adapter Included</li>
+                        <li>Cross-Platform Support</li>
+                        <li>2.5m Braided Cable</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta-section" class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Elevate Your Game?</h2>
+            <p class="cta-description">
+                Join thousands of pro gamers who trust our headphones for competitive excellence.
+            </p>
+            <div class="cta-buttons">
+                <button class="btn-primary">Order Now - $199.99</button>
+                <button class="btn-secondary">View Specifications</button>
+            </div>
+            <div class="cta-features">
+                <div class="cta-feature-item">
+                    <span class="cta-icon">✓</span>
+                    <span>Free Shipping</span>
+                </div>
+                <div class="cta-feature-item">
+                    <span class="cta-icon">✓</span>
+                    <span>2 Year Warranty</span>
+                </div>
+                <div class="cta-feature-item">
+                    <span class="cta-icon">✓</span>
+                    <span>30-Day Returns</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
